@@ -6,7 +6,6 @@
 
 [![Swift Package Index](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Famir-magdy-of-wizardlabz%2Fkiahk%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/amir-magdy-of-wizardlabz/kiahk)
 [![Platforms](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Famir-magdy-of-wizardlabz%2Fkiahk%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/amir-magdy-of-wizardlabz/kiahk)
-[![CocoaPods version](https://img.shields.io/cocoapods/v/Kiahk.svg)](https://cocoapods.org/pods/Kiahk)
 [![GitHub stars](https://img.shields.io/github/stars/amir-magdy-of-wizardlabz/kiahk?style=flat&logo=github)](https://github.com/amir-magdy-of-wizardlabz/kiahk/stargazers)
 [![license](https://img.shields.io/github/license/amir-magdy-of-wizardlabz/kiahk.svg)](../LICENSE)
 
@@ -15,9 +14,10 @@
 Coptic calendar arithmetic — date conversion, Easter, and feast days. Swift port of [kiahk](https://github.com/amir-magdy-of-wizardlabz/kiahk). Identical results to all other ports against `core/test-vectors.json`.
 
 **Swift Package Index:** <https://swiftpackageindex.com/amir-magdy-of-wizardlabz/kiahk>
-**CocoaPods:** <https://cocoapods.org/pods/Kiahk>
 
 ## Install (Swift Package Manager)
+
+This is the recommended way to install Kiahk.
 
 Add to your `Package.swift`:
 
@@ -34,12 +34,12 @@ targets: [
 
 Or in Xcode: **File → Add Package Dependencies…** and paste the repo URL.
 
-## Install (CocoaPods)
+## Install (CocoaPods, from GitHub)
 
-Add to your `Podfile`:
+CocoaPods trunk became read-only on 2 December 2026, so version 0.1.7 and later are not published there. To use them with CocoaPods, point your `Podfile` at the GitHub tag:
 
 ```ruby
-pod 'Kiahk', '~> 0.1.7'
+pod 'Kiahk', :git => 'https://github.com/amir-magdy-of-wizardlabz/kiahk.git', :tag => 'v0.1.7'
 ```
 
 Then `pod install`. Supports iOS 13+, macOS 10.15+, tvOS 13+, watchOS 6+.

@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **Swift: releases are no longer published to CocoaPods.** CocoaPods trunk became read-only on 2 December 2026, so 0.1.7 and later are not available there; versions already on trunk still install. Use Swift Package Manager, or point your `Podfile` at the GitHub tag (see `swift/README.md`). `Kiahk.podspec` stays in the repo for that purpose, and the `release-cocoapods.yml` workflow has been removed.
+
+---
+
 ## [0.1.7] — 2026-12-29
 
 ### Fixed
