@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7
+
+- No changes in the Dart port; version bump to stay in step with the other ports (npm `require()` fix).
+
+
 ## 0.1.6
 
 - **Fix: the Nativity is now 7 January in every year.** It was resolved as a
