@@ -23,7 +23,6 @@ Coptic calendar arithmetic — date conversion, Easter, and feast days. A small,
 [![pub.dev](https://img.shields.io/pub/v/kiahk.svg?label=pub.dev&logo=dart)](https://pub.dev/packages/kiahk)
 [![pkg.go.dev](https://img.shields.io/github/v/tag/amir-magdy-of-wizardlabz/kiahk?filter=v*&label=pkg.go.dev&logo=go)](https://pkg.go.dev/github.com/amir-magdy-of-wizardlabz/kiahk/go)
 [![NuGet](https://img.shields.io/nuget/v/Kiahk.svg?label=NuGet&logo=nuget)](https://www.nuget.org/packages/Kiahk/)
-[![CocoaPods](https://img.shields.io/cocoapods/v/Kiahk.svg?label=CocoaPods&logo=cocoapods)](https://cocoapods.org/pods/Kiahk)
 [![SwiftPM](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Famir-magdy-of-wizardlabz%2Fkiahk%2Fbadge%3Ftype%3Dswift-versions&label=SwiftPM&logo=swift)](https://swiftpackageindex.com/amir-magdy-of-wizardlabz/kiahk)
 [![C release](https://img.shields.io/github/v/release/amir-magdy-of-wizardlabz/kiahk?label=C%20tarball&logo=github)](https://github.com/amir-magdy-of-wizardlabz/kiahk/releases/latest)
 
@@ -63,8 +62,8 @@ Same algorithms, same `core/test-vectors.json` contract, distributed through eac
 | PHP | [`php/`](php/) | [![Packagist](https://img.shields.io/packagist/v/wizardlabz/kiahk.svg?label=Packagist)](https://packagist.org/packages/wizardlabz/kiahk) | `composer require wizardlabz/kiahk` |
 | Go | [`go/`](go/) | [![pkg.go.dev](https://pkg.go.dev/badge/github.com/amir-magdy-of-wizardlabz/kiahk/go.svg)](https://pkg.go.dev/github.com/amir-magdy-of-wizardlabz/kiahk/go) | `go get github.com/amir-magdy-of-wizardlabz/kiahk/go` |
 | Dart / Flutter | [`dart/`](dart/) | [![pub.dev](https://img.shields.io/pub/v/kiahk.svg?label=pub.dev)](https://pub.dev/packages/kiahk) | `dart pub add kiahk` |
-| Swift (SwiftPM) | [`swift/`](swift/) | [![SwiftPM](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Famir-magdy-of-wizardlabz%2Fkiahk%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/amir-magdy-of-wizardlabz/kiahk) | add `https://github.com/amir-magdy-of-wizardlabz/kiahk.git` to `Package.swift` |
-| Swift (CocoaPods) | [`swift/`](swift/) | [![CocoaPods](https://img.shields.io/cocoapods/v/Kiahk.svg?label=CocoaPods)](https://cocoapods.org/pods/Kiahk) | `pod 'Kiahk'` in `Podfile` |
+| Swift (SwiftPM, recommended) | [`swift/`](swift/) | [![SwiftPM](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Famir-magdy-of-wizardlabz%2Fkiahk%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/amir-magdy-of-wizardlabz/kiahk) | add `https://github.com/amir-magdy-of-wizardlabz/kiahk.git` to `Package.swift` |
+| Swift (CocoaPods) | [`swift/`](swift/) | from GitHub ([why](swift/README.md#install-cocoapods-from-github)) | `pod 'Kiahk', :git => 'https://github.com/amir-magdy-of-wizardlabz/kiahk.git', :tag => 'v0.1.7'` in `Podfile` |
 | C# / .NET | [`csharp/`](csharp/) | [![NuGet](https://img.shields.io/nuget/v/Kiahk.svg?label=NuGet)](https://www.nuget.org/packages/Kiahk/) | `dotnet add package Kiahk` |
 | Kotlin / JVM / Android | [`kotlin/`](kotlin/) | [![Maven Central](https://img.shields.io/maven-central/v/com.wizardlabz/kiahk.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.wizardlabz/kiahk) | `implementation("com.wizardlabz:kiahk:0.1.7")` in Gradle |
 | C | [`c/`](c/) | [![Release](https://img.shields.io/github/v/release/amir-magdy-of-wizardlabz/kiahk?label=release)](https://github.com/amir-magdy-of-wizardlabz/kiahk/releases/latest) | download tarball or `add_subdirectory(c)` in CMake |
@@ -190,7 +189,7 @@ Registry download counts are inflated by mirrors and security-scanner bots — s
 - **PyPI** — the badge points to [pepy.tech](https://www.pepy.tech/projects/kiahk), which filters most bot traffic and gives the closest thing to a real human-install count.
 - **npm** — the badge points to [npm-stat.com](https://npm-stat.com/charts.html?package=kiahk) for daily / per-country breakdown. npm's raw `/dm/` counter includes a lot of CI install activity.
 - **Packagist** — counts are reasonably honest because Composer caches aggressively.
-- **NuGet / CocoaPods** — counts dominated by package-restore in CI; treat as a *direction-of-travel* indicator, not absolute usage.
+- **NuGet** — counts dominated by package-restore in CI; treat as a *direction-of-travel* indicator, not absolute usage.
 - **Maven Central** and **pkg.go.dev** — don't expose download stats publicly by design. The library is there; you just can't see who's pulling it.
 - **GitHub stars / forks** — small but more honest signals than any of the above. Star the repo if you find it useful.
 
