@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ---
 
+## [Unreleased]
+
+### Fixed
+
+- **JS: the npm package can now be loaded with `require('kiahk')`.** The `exports` map offered only an `import` entry, so CommonJS projects, and tools that resolve packages the CommonJS way (such as `tsx` in a project without `"type": "module"`), failed with `ERR_PACKAGE_PATH_NOT_EXPORTED`. The package now ships a CommonJS build with its own types in `dist/cjs/` beside the unchanged ES module build. No API or date changes; the other ports are not affected.
+
+---
+
 ## [0.1.6] — 2026-08-15
 
 ### Fixed
