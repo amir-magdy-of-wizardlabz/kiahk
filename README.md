@@ -154,7 +154,7 @@ The **Julian Day Number (JDN)** is a continuous integer count of days from a sin
 
 ### Can I use Kiahk in browser JavaScript / on Android / on iOS?
 Yes — every port is pure-language with no native dependencies:
-- **Browser JS** — the JS port is ESM-only and has zero Node-specific APIs at runtime; works in any modern browser
+- **Browser JS** — the JS port ships as ES modules (plus a CommonJS build for Node) and has zero Node-specific APIs at runtime; works in any modern browser
 - **Android** — the Kotlin/JVM port targets JVM 11, Android API 26+ (use Android Gradle Plugin's desugaring for older)
 - **iOS / macOS / tvOS / watchOS / visionOS / Linux** — the Swift port is pure-Swift with only `Foundation`; works on every Apple OS plus Linux (and even Android via SwiftPM)
 - **Server / CLI** — all 9 ports work as backend libraries
